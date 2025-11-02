@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마스크팩 랜딩페이지</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #fdfdfd;
+      font-family: "Noto Sans KR", sans-serif;
+      overflow-x: hidden; /* 가로 스크롤 방지 */
+    }
+
+    .container {
+      position: relative;
+      width: 100vw; /* 뷰포트 가로폭에 맞춤 */
+      margin: 0 auto;
+    }
+
+    .landing-image {
+      width: 100vw; /* 브라우저 가로폭에 맞게 */
+      height: auto; /* 비율 유지 */
+      display: block;
+    }
+
+    /* CTA 버튼 */
+    .cta-button {
+      position: absolute;
+      bottom: 4.5%;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #d99ca4;
+      color: #fff;
+      border: none;
+      padding: 14px 48px;
+      border-radius: 30px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      transition: all 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #c6848d;
+      transform: translateX(-50%) scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="landing.png" alt="마스크팩 랜딩 이미지" class="landing-image" />
+    <button class="cta-button" onclick="goToNaver()">시작</button>
+  </div>
+
+  <script>
+    function goToNaver() {
+      window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSeKoJ3Yun6de1di-cSpFVQa1NtLYub5lyHTBcx_X7QnB_1xZA/viewform";
+    }
+  </script>
+</body>
+</html>
